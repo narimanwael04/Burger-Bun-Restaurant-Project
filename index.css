@@ -1,0 +1,236 @@
+body{
+    width: 100%;
+}
+/* first section ##############################################  */
+.head {
+    background: 
+      linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+      url(images/banner.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 800px;
+}
+
+.inner {
+   height: 800px;
+    width: 70%;
+    background-color: transparent;
+    margin-inline: 15%;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  color: white;
+}
+.logo{
+   height: 40px;
+    width: 30%;
+    background-color: transparent;
+}
+.logo img {
+   height: 40px;
+    width: 14%;
+    float: left;
+}
+.logo p{
+    font-weight: bold;
+    text-transform: capitalize;
+    margin: 13px;
+    float: left;
+    font-size: 20px;
+}
+.nav {
+    height: 40px;
+    width: 60%;
+    margin-block: -38px;
+    float: right;
+    text-transform: capitalize;
+    background-color: transparent; 
+}
+.list{
+    list-style: none;
+}
+.list li{
+    margin-inline: 18px;
+    float: right;
+    font-weight: bold;
+    font-size: larger;
+}
+.list li:hover{
+    color: rgb(235 183 53);
+}
+.description{
+   height: 650px;
+    width: 65%;
+    background-color: transparent;
+    margin-block: 118px;
+}
+.text{
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 37px;
+}
+.h{
+   -webkit-text-stroke: 2px white;
+    color: transparent;
+    font-size: 100px;
+    margin-block: 60px;
+    font-family: fantasy;
+    text-transform: capitalize;
+
+}
+.para{
+    font-size: 18px;
+    /* margin-block: -48px; */
+    margin-inline: 20px;
+}
+.button{
+    margin-block: 80px;
+    margin-inline: 20px;
+}
+button{
+    width: 30%;
+    height: 50px;
+    margin-inline: 5px;
+    border-radius: 10px;
+    background-color: transparent;
+    font-size: 15px;
+    text-transform: capitalize;
+    font-family: serif;
+    font-weight: bold;
+    color: rgb(235 183 53) ;
+    border: 2px solid rgb(235 183 53);
+}
+button:hover{
+    background-color: rgb(235 183 53);
+    color: black;
+}
+/* second section ##############################################  */
+.section{
+    width: 100%;
+    height: 400px;
+    background-color: whitesmoke;
+}
+.in{
+    width: 90%;
+    height: 400px;
+    background-color: whitesmoke;
+    margin-inline: 70px;
+    margin-left: 130px;
+}
+ .sec1,.sec2,.sec3 {
+    width: 22% ;
+    height: 330px;
+    float: left;
+    margin-inline: 58px;
+    margin-left: 70px;
+    background-color: whitesmoke;
+    margin-block: 25px ;
+    border-radius: 10px;
+    text-align: center;
+    color: #000000c4;
+    box-shadow: 5px 5px 5px #0000008f;
+    box-sizing: border-box;
+ }
+h2{
+    text-align: center;
+    font-size: 30px;
+    text-transform: capitalize;
+}
+.image{
+    width: 30px;
+    padding: 20px;
+}
+/* third section ##############################################  */
+.container{
+    width: 100%;
+    height: 550px;
+    background-color: white;
+}
+.cont{
+    width: 70%;
+    height: 550px;
+    background-color: white;
+    margin-inline: 205px;
+}
+.list1{
+    width: 40%;
+    height: 550px;
+    background-color: white;
+    float: left;
+}
+.list1 ul li{
+    font-size: 24px;
+    margin-block: 50px;
+    color: #0000008f;
+    text-transform: capitalize;
+    font-weight: 20px;
+}
+.list1 ul{
+   list-style-type: "\2661";
+}
+.list1 ul li::marker{
+    color: rgb(235 183 53);
+    font-weight: bold;
+    font-size: 20px;
+}
+.pic {
+    background-color: transparent;
+    width: 40%;
+    height: 50px;
+    float: right;
+    text-align: center;
+    margin-block: -30px;
+}
+.pic img{
+     margin-left: 95px;
+}
+/* fourth section ##############################################  */
+.footer{
+    width: 100%;
+    height: 350px;
+    background: 
+      linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+      url(images/bg.jpg);
+    background-size: cover;
+}
+.foot{
+    background-color: transparent;
+    width: 50%;
+    height: 240px;
+    margin-inline: 450px;
+    position: absolute;
+    margin-top: 70px;
+}
+.pa{
+    width: 80%;
+    height: 50px;
+    background-color: transparent;
+    margin-left: 50px;  
+}
+.pa p{
+    text-align: center;
+    font-size: 40px;
+    text-transform: capitalize;
+    font-weight: bold;
+    color: white;
+}
+span{
+    color: rgb(235 183 53) ;
+}
+.but{
+     width: 80%;
+    height: 50px;
+    background-color: transparent;
+    margin-left: 140px;
+   margin-top: 40px;
+}
+/* fifth section ##############################################  */
+.footer2{
+    background-color: #000000b0;
+    height: 50px;
+    width: 100%;
+}
+marquee{
+    text-align: center;
+    margin-block: 12px;
+    color: white;
+}

@@ -1,0 +1,198 @@
+body{
+    font-family: arial;
+}
+.main{
+    width: 100%;
+}
+/* Header ############################### */
+.header{
+    width: 100%;
+    height: 800px;
+    /* background: linear-gradient(#0009,#0009) ,url(../images/banner.jpg) no-repeat left bottom/cover; */
+    background: #777 url(../images/banner.jpg) no-repeat left bottom/cover;
+    background-blend-mode: multiply;
+}
+.inner{
+    width: 70%;
+    height: 100%;
+    margin: auto;
+}
+.logo{
+    width: 250px;
+    height: 100px;
+    float: left;
+}
+.logo h2{
+    color: #fff;
+    float: left;
+}
+.logo img{
+    float: left;
+    margin-right: 20px;
+}
+.navbar{
+    width: 600px;
+    height: 100px;
+    float: right;
+}
+.navbar ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.navbar ul li{
+    float: left;
+    width: 150px;
+    height: 100px;
+    text-align: center;
+    line-height: 100px;
+    color: #fff;
+}
+.navbar ul li.active{
+    color: orange;
+}
+.clear{
+    clear: both;
+}
+.header-content{
+    width: 60%;
+    height: 600px;
+    margin-top: 50px;
+}
+.header-content h2{
+    color: #fff;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+.header-content h1{
+    font-size: 120px;
+    font-family: "arial black";
+    line-height: 100px;
+    -webkit-text-stroke: 2px #fff;
+    color: transparent;
+}
+.header-content p{
+    color: #fff;
+    padding: 10px;
+}
+.header-content ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.header-content ul li{
+    width: 120px;
+    height: 50px;
+    border: 1px solid #f90;
+    text-align: center;
+    line-height: 50px;
+    color: #f90;
+    border-radius: 10px;
+    margin: 5px;
+    float: left;
+}
+.header-content ul li:hover{
+    background: #f90;
+    color: #000;
+}
+/* Second Section ############################### */
+.section2{
+    width: 100%;
+    background: lightgray;
+    height: 400px;
+}
+
+.block{
+    width: 30%;
+    height: 300px;
+    margin-block: 50px;
+    margin-inline: 1.6%;
+    float: left;
+    background: #fff;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+span{
+    text-decoration: underline;
+}
+
+/*Section 3 ############################### */
+.section3{
+    width: 100%;
+    height: 550px;
+}
+.sideleft{
+    width: 50%;
+    height: 550px;
+    float: left;
+}
+.sideleft ul{
+    font-size: 24px;
+    list-style: '\2661';
+}
+.sideleft li{
+    font-size: 30px;
+    height: 80px;
+    padding-left: 20px;
+}
+.sideleft li::marker{
+    color: #f90;
+}
+.sideright{
+    float: right;
+    width: 40%;
+    height: 550px;
+}
+.sideright img{
+    height:100%
+}
+/*Section 4 ############################### */
+.section4{
+    width: 100%;
+    height: 350px;
+    background: linear-gradient(#0005,#0005) , url(../images/bg.jpg) no-repeat center/cover fixed;
+    padding-top: 75px;
+    box-sizing: border-box;
+}
+
+.callus{
+    width: 600px;
+    height: 200px;
+    margin: auto;
+    font-size: 30px;
+    color: #fff;
+}
+.orange{
+    color: #f90;
+}
+.callus ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.callus ul li{
+    width: 200px;
+    height: 50px;
+    border: 1px solid #f90;
+    text-align: center;
+    line-height: 50px;
+    color: #f90;
+    border-radius: 10px;
+    margin: 20px;
+    float: left;
+}
+.callus ul li:hover{
+    background: #f90;
+    color: #000;
+}
+
+/*Footer ############################### */
+.footer{
+    height: 50px;
+    background: #000;
+    text-align: center;
+    color: #fff;
+    line-height: 50px;
+}
